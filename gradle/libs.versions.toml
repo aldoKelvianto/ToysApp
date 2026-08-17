@@ -16,7 +16,8 @@ koin-core = { group = "io.insert-koin", name = "koin-core", version.ref = "koin"
 koin-android-compose = "io.insert-koin:koin-androidx-compose:3.2.1"
 compose-activity = "androidx.activity:activity-compose:1.10.0"
 compose-ui = { group = "androidx.compose.ui", name = "ui" }
-compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
 compose-material = { group = "androidx.compose.material", name = "material" }
 apache-commons-codec = "commons-codec:commons-codec:1.16.1"
 junit = "junit:junit:4.13.2"
@@ -30,7 +31,7 @@ gradle-plugin-kotlin = { group = "org.jetbrains.kotlin", name = "kotlin-gradle-p
 gradle-plugin-compose-compiler = { group = "org.jetbrains.kotlin", name = "compose-compiler-gradle-plugin", version.ref = "kotlin" }
 
 [bundles]
-compose = ["compose-activity", "compose-ui", "compose-ui-tooling", "compose-material"]
+compose = ["compose-activity", "compose-ui", "compose-ui-tooling-preview", "compose-material"]
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "androidGradlePlugin" }

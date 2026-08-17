@@ -32,6 +32,8 @@ class AndroidApplicationComposeConventionPlugin : Plugin<Project> {
                 val composeBom = platform(libs.findLibrary("androidx-compose-bom").get())
                 add("implementation", composeBom)
                 add("implementation", libs.findBundle("compose").get())
+                add("debugImplementation", composeBom)
+                add("debugImplementation", libs.findLibrary("compose-ui-tooling").get())
                 add("testImplementation", libs.findLibrary("junit").get())
                 add("androidTestImplementation", libs.findLibrary("androidJunit").get())
                 add("androidTestImplementation", libs.findLibrary("androidEspresso").get())
